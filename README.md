@@ -4,7 +4,7 @@ Welcome to the Backend Engineer Exam! This repository contains the requirements 
 
 ## 📋 Exam Overview
 
-You are a backend engineer working under Mr. Roney Jae, the CTO of a new generation fintech ecosystem. Mr. Roney Jae wants you to implement a POC e-wallet backend system that they will use to raise funds for their visionary fintech startup.
+You are a backend engineer working for Mr. Roney Jae, the CTO of a new generation fintech ecosystem. Mr. Roney Jae wants you to implement a POC e-wallet backend system that he will use to raise funds for his visionary fintech startup.
 
 ## 📖 Instructions
 
@@ -12,8 +12,8 @@ You are a backend engineer working under Mr. Roney Jae, the CTO of a new generat
 
 ## 🎯 Key Features to Implement
 
-- 👤 **User Management**: Registration, authentication, user profiles
-- 💰 **Balance Management**: View balances, transaction history
+- 👤 **User Management**: Registration, authentication
+- 💰 **Balance Management**: View user balances
 - 💳 **Top-up Functionality**: Integration with external payment service
 - 🔄 **Money Transfer**: Transfer money between users
 
@@ -22,7 +22,7 @@ You are a backend engineer working under Mr. Roney Jae, the CTO of a new generat
 - **Framework**: NestJS (required)
 - **Language**: TypeScript (required)
 - **Database**: Your choice (PostgreSQL, MySQL, MongoDB, etc.)
-- **Authentication**: Your choice
+- **Authentication**: Your choice (just a simple API key is fine)
 
 ## 🤖 AI Assistance
 
@@ -42,7 +42,7 @@ When ready to submit, ensure you have:
 
 ## 🆘 Support
 
-If you have questions about the exam requirements, please refer to the [instruction.md](./instruction.md) file first. The instructions are designed to be comprehensive and self-contained. If you have any questions, you can send an email to parin@scb10x.com
+If you have questions about the exam requirements, please refer to the [instruction.md](./instruction.md) file first. The instructions are designed to be comprehensive and self-contained. If you have any questions, you can send an email to parin@scb10x.com.
 
 ## 🎉 Good Luck!
 
